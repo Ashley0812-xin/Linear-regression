@@ -9,6 +9,7 @@ Original file is located at
 
 import streamlit as st
 from joblib import load
+import numpy as np
 
 #load the model
 model = load('linear_regression_model.joblib')
